@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light only" />
+  <title>声波护照 Harmony - 隐私政策</title>
+  <style>
+    :root {
+      --bg: #f4f7f6;
+      --panel: rgba(255, 255, 255, 0.92);
+      --text: #153126;
+      --muted: #5f7a6f;
+      --line: #d7e5de;
+      --brand: #0f5a43;
+      --brand-soft: #dff2ea;
+      --accent: #1f7a5b;
+      --shadow: 0 20px 48px rgba(21, 49, 38, 0.08);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background:
+        radial-gradient(circle at top left, #e7f3ee 0, rgba(231, 243, 238, 0) 36%),
+        linear-gradient(180deg, #f8fbfa 0%, var(--bg) 100%);
+      color: var(--text);
+      font-family: "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap {
+      width: min(960px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 56px;
+    }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      border-radius: 28px;
+      background:
+        linear-gradient(135deg, rgba(15, 90, 67, 0.94), rgba(11, 50, 38, 0.96)),
+        #0c3d2d;
+      color: #f5fffb;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 240px;
+      height: 240px;
+      border-radius: 999px;
+      background: radial-gradient(circle, rgba(223, 242, 234, 0.28) 0%, rgba(223, 242, 234, 0) 70%);
+      pointer-events: none;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      color: rgba(245, 255, 251, 0.88);
+      font-size: 13px;
+      letter-spacing: 0.04em;
+    }
+    h1 {
+      margin: 16px 0 8px;
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.15;
+    }
+    .lead {
+      margin: 0;
+      max-width: 760px;
+      color: rgba(245, 255, 251, 0.82);
+      font-size: 15px;
+    }
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .meta-card {
+      padding: 14px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .meta-label {
+      font-size: 12px;
+      color: rgba(245, 255, 251, 0.66);
+    }
+    .meta-value {
+      margin-top: 4px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .card {
+      padding: 22px;
+      margin-bottom: 14px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--panel);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+      line-height: 1.3;
+    }
+    p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    .tips {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .tip {
+      padding: 14px 16px;
+      border-radius: 18px;
+      border: 1px solid #cfe4db;
+      background: var(--brand-soft);
+      color: #255845;
+      font-size: 14px;
+    }
+    .footer {
+      padding: 18px 4px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(100%, calc(100% - 24px));
+        padding-top: 18px;
+      }
+      .hero,
+      .card {
+        padding: 18px;
+        border-radius: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">声波护照 · Harmony</div>
+      <h1>隐私政策</h1>
+      <p class="lead">
+        欢迎使用声波护照。我们重视你的个人信息与隐私安全。本政策用于说明在你使用声波护照鸿蒙版过程中，
+        我们如何收集、使用、存储和保护相关信息。
+      </p>
+      <div class="meta">
+        <div class="meta-card">
+          <div class="meta-label">产品名称</div>
+          <div class="meta-value">声波护照</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">适用版本</div>
+          <div class="meta-value">鸿蒙版</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">生效日期</div>
+          <div class="meta-value">2026年4月7日</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>一、我们处理的信息范围</h2>
+      <p>为了向你提供专注、环境音与记录管理等核心功能，我们可能处理以下信息：</p>
+      <ul>
+        <li>本地使用数据：如专注时长、专注记录、已选择场景、声音布局、每日目标、低干扰开关状态等。</li>
+        <li>设备基础信息：为保障应用正常运行，系统可能向应用提供必要的设备标识信息、系统版本信息、网络状态信息。</li>
+        <li>协议确认状态：用于记录你是否已阅读并同意《用户协议》与《隐私政策》。</li>
+      </ul>
+      <p>目前版本不提供账号注册、云同步、会员订阅、内购购买等能力，也不会基于此收集相关账户或支付信息。</p>
+    </section>
+
+    <section class="card">
+      <h2>二、我们如何使用相关信息</h2>
+      <ul>
+        <li>用于实现环境音播放、专注计时、专注记录展示、场景切换、个性化设置保存等基础功能。</li>
+        <li>用于在应用再次启动时恢复你的上次使用状态，提升连续使用体验。</li>
+        <li>用于判断并展示你的专注进度、最近记录、每日目标完成情况等页面信息。</li>
+      </ul>
+      <p>我们不会将你的本地专注记录用于画像、广告投放或向无关第三方提供。</p>
+    </section>
+
+    <section class="card">
+      <h2>三、存储方式与保存期限</h2>
+      <ul>
+        <li>你的专注记录、场景配置和设置偏好默认保存在设备本地。</li>
+        <li>相关数据的保存期限以实现产品功能所必需为限，除非你主动清除应用数据或卸载应用。</li>
+        <li>如果未来新增云同步、账号服务或其他网络功能，我们会在功能上线前另行说明并征求你的同意。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>四、我们如何保护你的信息</h2>
+      <ul>
+        <li>我们采取合理的技术与管理措施，尽量防止信息被未经授权访问、披露、篡改或丢失。</li>
+        <li>当前版本以本地数据存储为主，可降低信息在网络传输过程中泄露的风险。</li>
+        <li>尽管如此，互联网环境并非绝对安全，请你妥善保管自己的设备并保持系统处于安全状态。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>五、第三方服务与共享说明</h2>
+      <p>当前版本默认不接入用于广告投放、统计分析或账号体系的第三方商业服务。</p>
+      <p>除法律法规另有要求，或为履行法定义务、响应司法及监管要求外，我们不会向第三方共享你的个人信息。</p>
+    </section>
+
+    <section class="card">
+      <h2>六、你的权利</h2>
+      <ul>
+        <li>你可以通过卸载应用、清除应用数据等方式删除本地保存的相关数据。</li>
+        <li>你可以在首次启动时选择不同意本政策；但在该情况下，你将无法继续使用本应用的主要功能。</li>
+        <li>如果你对本政策内容存在疑问，可通过开发者公开联系方式与我们联系。</li>
+      </ul>
+      <div class="tips">
+        <div class="tip">提示：当前版本不提供账号系统，因此暂不涉及账号查询、更正、导出等在线处理能力。</div>
+        <div class="tip">提示：如后续版本新增权限调用或个人信息处理场景，我们会同步更新本页面内容。</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>七、未成年人保护</h2>
+      <p>如你为未成年人，建议在监护人陪同下阅读并理解本政策，并在取得监护人同意后使用本应用。</p>
+    </section>
+
+    <section class="card">
+      <h2>八、政策更新</h2>
+      <p>我们可能根据产品功能迭代、法律法规变化或监管要求更新本隐私政策。更新后的版本将发布在本页面，并以更新日期作为生效依据。</p>
+    </section>
+
+    <section class="card">
+      <h2>九、联系与说明</h2>
+      <p>如果你对本隐私政策有任何问题、意见或建议，可通过应用发布页或开发者公开联系方式联系我们。</p>
+      <p><a href="./index.html">返回文档首页</a></p>
+    </section>
+
+    <div class="footer">
+      本页面为声波护照鸿蒙版隐私政策网页文件，可直接部署至 GitHub Pages。
+    </div>
+  </main>
+</body>
+</html>
